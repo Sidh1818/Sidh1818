@@ -26,13 +26,13 @@
 Role: Full Stack Developer & AI/ML Engineer
 Education: Computer Science Student
 Focus: Building Scalable Applications
-Specialization: MERN Stack | AI/ML | DSA
+Specialization: AI/ML | DSA
 Expertise: JavaScript, Python, Java, C++, Cloud
 ```
 
 **🎯 What I Bring:**
 - ✅ Full-stack development (Frontend + Backend + AI/ML)
-- ✅ MERN Stack expertise & database optimization
+- ✅ Database optimization
 - ✅ AI/ML Model Development & Integration
 - ✅ Data Structures & Algorithms mastery
 - ✅ Problem solving & competitive programming
@@ -79,7 +79,7 @@ Expertise: JavaScript, Python, Java, C++, Cloud
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,python,java,cpp,mongodb,mysql,git,github,vscode,aws,firebase,tailwind,express,nextjs,tensorflow,opencv,docker" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,python,java,cpp,mongodb,mysql,git,github,vscode,aws,firebase,tensorflow,opencv,docker" />
 </p>
 
 ---
