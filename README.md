@@ -92,10 +92,6 @@ Expertise: JavaScript, Python, Java, C++, Cloud
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sidh1818&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 </div>
 
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Sidh1818&theme=radical&hide_border=false" alt="GitHub Streak" />
-</div>
-
 ### 💻 Language Distribution
 
 <table align="center">
