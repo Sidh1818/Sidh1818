@@ -22,15 +22,17 @@
 
 ## 🚀 About Me
 
-```yaml
+## 🚀 About Me
 
-**🎯 What I Bring:**
-- ✅ Full-stack development (Frontend + Backend + AI/ML)
-- ✅ Database optimization
-- ✅ AI/ML Model Development & Integration
-- ✅ Data Structures & Algorithms mastery
-- ✅ Problem solving & competitive programming
-- ✅ Building cool and innovative projects
+```yaml
+🎯 What I Bring:
+  - 💻 Full-Stack Development (HTML, CSS, JavaScript, Flask, React)
+  - 🤖 AI/ML Model Development, Training & Deployment
+  - 🗄️ Database Design & Performance Optimization
+  - 📊 Strong Foundation in Data Structures & Algorithms
+  - 🧩 Competitive Programming & Analytical Problem Solving
+  - 🚀 Building Innovative, Scalable & User-Centric Applications
+```
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sidh1818&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area_color=00D9FF&area=true&hide_border=true" alt="Contribution Activity Graph" width="95%">
