@@ -23,12 +23,6 @@
 ## 🚀 About Me
 
 ```yaml
-Role: Full Stack Developer & AI/ML Engineer
-Education: Computer Science Student
-Focus: Building Scalable Applications
-Specialization: AI/ML | DSA
-Expertise: JavaScript, Python, Java, C++, Cloud
-```
 
 **🎯 What I Bring:**
 - ✅ Full-stack development (Frontend + Backend + AI/ML)
