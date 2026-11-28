@@ -22,8 +22,6 @@
 
 ## 🚀 About Me
 
-## 🚀 About Me
-
 ```yaml
 🎯 What I Bring:
   - 💻 Full-Stack Development (HTML, CSS, JavaScript, Flask, React)
@@ -84,9 +82,9 @@
 
 ## 📊 GitHub Analytics
 
-## <div align="center">
-##  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sidh1818&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-## </div>
+<div align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sidh1818&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</div>
 
 
 
