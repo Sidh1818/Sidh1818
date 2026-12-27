@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0077B5&height=200&section=header&text=Sidh%20Khurana&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0077B5&height=200&section=header&text=Code.%20Build.%20Innovate.&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
 
 # Hey 👋, I'm Sidh Khurana
 
