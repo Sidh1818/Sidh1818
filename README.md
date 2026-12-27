@@ -1,162 +1,221 @@
-<h1 align="center">Hey 👋 I'm Sidh</h1>
+
+<!-- ================= HEADER ================= -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sidh%20Khurana&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full-Stack+Developer;AI-ML+Enthusiast;Problem+Solver;Always+Learning&font=Fira+Code&center=true&width=600&height=50&color=f75c7e&vCenter=true&pause=1000&size=22" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0077B5&height=200&section=header&text=Sidh%20Khurana&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
 
-<h3 align="center">💻 Full Stack Developer | AI/ML Enthusiast | Problem Solver</h3>
+# Hey 👋, I'm Sidh Khurana
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="350">
+### Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast
+
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Full-Stack+Developer;AI%2FML+Enthusiast;Competitive+Programmer;Building+Intelligent+Applications;Always+Learning+%26+Growing&font=Fira+Code&center=true&width=650&height=50&color=00D9FF&vCenter=true&pause=1000&size=22" />
+
+<p>
+  <a href="https://github.com/Sidh1818">
+    <img src="https://komarev.com/ghpvc/?username=Sidh1818&label=Profile%20Views&color=0e75b6&style=flat-square" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Sidh1818?label=Followers&style=flat-square&color=blue" />
+</p>
+
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-
-<img align="right" height="300" src="https://github.com/user-attachments/assets/8a185987-a963-4d3f-bbff-c8176e299c76" alt="Laptop Person" />
+<!-- ================= ABOUT ME ================= -->
 
 ## 🚀 About Me
 
-```yaml
-🎯 What I Bring:
-  - 💻 Full-Stack Development (HTML, CSS, JavaScript, Flask, React)
-  - 🤖 AI/ML Model Development, Training & Deployment
-  - 🗄️ Database Design & Performance Optimization
-  - 📊 Strong Foundation in Data Structures & Algorithms
-  - 🧩 Competitive Programming & Analytical Problem Solving
-  - 🚀 Building Innovative, Scalable & User-Centric Applications
-```
+<img align="right" alt="Coding" width="300" src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif"/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sidh1818&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area_color=00D9FF&area=true&hide_border=true" alt="Contribution Activity Graph" width="95%">
-</div>
+I'm an aspiring engineer passionate about building scalable software solutions and intelligent applications.
+
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
+- 🧠 Strong foundation in Data Structures & Algorithms.
+- 🏗️ Experienced in developing REST APIs and database-driven applications.
+- 🏆 Participated in national-level coding competitions and hackathons.
+- 📚 Constantly learning, experimenting and improving my engineering skills.
+
+<br clear="right"/>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+<!-- ================= TECH STACK ================= -->
 
-<div align="center">
-  <h2>🌐 Connect With Me</h2>
-  <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" />
-  <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" />
-  <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" />
-</div>
+## 🛠️ Technical Skills
 
-<p align="center">
-  <a href="mailto:sidhkhurana06@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836&color=FF6B6B" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/sidh-khurana" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5&color=45B7D1" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/Sidhkhurana_18/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=FFA116&color=F39C12" alt="LeetCode" />
-  </a>
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,sql" />
 </p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="100">
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
-</div>
+### Frontend Development
 
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,python,java,cpp,mongodb,mysql,git,github,vscode,aws,firebase,tensorflow,opencv,docker" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
 </p>
 
+### Backend Development & Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,spring,mysql,mongodb,postgres,firebase,redis" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,aws,postman" />
+</p>
+
+**Core Concepts:** DSA, OOP, DBMS, Operating Systems, Computer Networks, System Design, REST APIs, Deep Learning, NLP, Computer Vision, RAG and LLMs.
+
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+<!-- ================= FEATURED PROJECTS ================= -->
+
+## 💻 Featured Projects
+
+### 1. AI-Based Surveillance System
+
+**Tech Stack:** Python | TensorFlow | MobileNet | LSTM | Computer Vision
+
+- Developed a deep learning-based surveillance system for detecting anomalous activities in video streams.
+- Combined MobileNet-based spatial feature extraction with LSTM temporal sequence modeling.
+- Implemented intelligent frame sampling to reduce computational overhead while retaining relevant visual information.
+- Designed severity-based event classification and real-time alert generation.
+
+### 2. Smart Product Pricing – Amazon ML Challenge
+
+**Tech Stack:** Python | XGBoost | LightGBM | NLP | Computer Vision
+
+- Developed an ML-based product price prediction pipeline using a dataset of 75K product listings.
+- Extracted textual features using TF-IDF and Sentence Transformers.
+- Integrated pretrained CNN-based image embeddings with engineered product features.
+- Built an XGBoost and LightGBM ensemble achieving a SMAPE score of 48.73.
+
+### 3. PBLSync – Smart PBL Team Management Platform
+
+**Tech Stack:** Python | Flask | PostgreSQL | JWT | REST APIs
+
+- Developed a collaborative platform for managing Project-Based Learning teams.
+- Implemented JWT authentication and role-based access control.
+- Integrated GitHub activity tracking and performance dashboards.
+- Streamlined project evaluation and team progress monitoring.
+
+### 4. MedCare – Healthcare Management Platform
+
+**Tech Stack:** Java | Spring Boot | PostgreSQL | Spring Security | AI Integration
+
+- Developed a healthcare management platform with patient, doctor and administrator modules.
+- Implemented secure authentication using Spring Security, JWT and BCrypt.
+- Integrated an AI-powered medicinal information chatbot using Groq API and WebClient.
+- Developed medicine-related conversational assistance with appropriate medical disclaimers.
+
+---
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+## 🏆 Achievements & Recognition
+
+- 🥇 **Amazon ML Challenge 2025:** Secured a global rank under 1000.
+- 💻 **LeetCode:** Solved 350+ problems, strengthening DSA and problem-solving skills.
+- 🏅 **IEEE Graphic Era ML Challenge:** Secured a Top 10 overall position among 150+ participating teams.
+- 🚀 **Neural Nexus 2.0:** Reached the finalist stage with Team Tech Ninjas.
+- 🌐 **Unstop:** Achieved a global rank under 1000.
+- 🎯 **Codev Club:** Organized technical events including Hack-a-Holic 3.0 and 4.0.
+
+---
+
+<!-- ================= GITHUB ANALYTICS ================= -->
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sidh1818&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sidh1818&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sidh1818&theme=github-dark-blue&hide_border=true" />
+
 </div>
 
+### 📈 Contribution Activity
 
-
-### 💻 Language Distribution
-
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sidh1818&theme=github_dark" alt="Top Languages by Repository" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sidh1818&theme=github_dark" alt="Top Languages by Commit" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 🏆 GitHub Trophies
 <div align="center">
-  <a href="https://github.com/Sidh1818">
-    <img src="https://github-trophies.vercel.app/?username=Sidh1818&theme=juicyfresh&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" />
-  </a>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sidh1818&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+### 💻 Most Used Languages
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sidh1818&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+
 </div>
 
 ---
 
-## 📊 LeetCode Stats
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/Sidhkhurana_18?theme=dark" alt="LeetCode Stats" />
-</div>
+<!-- ================= LEETCODE ================= -->
 
-## 💡 Core Expertise
+## 🧩 LeetCode Statistics
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Machine_Learning-FF6B6B?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="ML"/>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/MERN_Stack-4ECDC4?style=for-the-badge&logo=react&logoColor=white" alt="MERN"/>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Data_Structures-95E1D3?style=for-the-badge&logo=leetcode&logoColor=white" alt="DSA"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Full_Stack_Development-F38181?style=for-the-badge&logo=javascript&logoColor=white" alt="Full Stack"/>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Problem_Solving-AA96DA?style=for-the-badge&logo=hackerrank&logoColor=white" alt="Problem Solving"/>
-      </td>
-      <td align="center" width="33%">
-        <img src="https://img.shields.io/badge/Cloud_Computing-FCBAD3?style=for-the-badge&logo=aws&logoColor=white" alt="Cloud"/>
-      </td>
-    </tr>
-  </table>
+
+<img src="https://leetcard.jacoblin.cool/Sidhkhurana_18?theme=dark&font=Fira%20Code&ext=heatmap" width="80%" />
+
+<br/>
+
+<a href="https://leetcode.com/u/Sidhkhurana_18/">
+<img src="https://img.shields.io/badge/Visit%20LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
 </div>
 
 ---
 
-### ✍🏻 Random Dev Quote
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Connect With Me
+
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+
+<a href="mailto:sidhkhurana06@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/sidh-khurana">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Sidh1818">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/Sidhkhurana_18/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sidh1818&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
+<!-- ================= FOOTER ================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<div align="center">
+
+### 💡 "Building today what inspires tomorrow."
+
+<img src="https://user-images.githubusercontent.com/74038190/216655845-0b8b8b3c-9b2d-4c7a-a6d3-6c9a6f3e8c7d.gif" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0077B5&height=120&section=footer" width="100%" />
+
+</div>
